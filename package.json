@@ -48,7 +48,7 @@
     "@types/css-modules": "^1.0.5",
     "@types/react": "^19",
     "concurrently": "^10.0.7",
-    "glob": "^14",
+    "glob": "^15",
     "rimraf": "^6",
     "tsdown": "^0.23.7",
     "tslib": "^2.9.1",
